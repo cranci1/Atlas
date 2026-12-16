@@ -1,5 +1,8 @@
 # Atlas
 
+> [!Note]
+> Newer version at [sorb3tto's Atlas](https://github.com/sorb3tto/Atlas)
+
 Nato come capolavoro per l'anno scolastico 2025/2026, Atlas è un client, non ufficiale, di Argo didUp che permette di visulizzare i propri dati in uno spazio dedicato allo studente.
 
 ## Screenshots
